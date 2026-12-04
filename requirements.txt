@@ -1,0 +1,8 @@
+import os
+
+# Записываем зависимости для первой и второй частей проекта
+requirements = """pandas
+numpy
+matplotlib
+scikit-learn
+"""
