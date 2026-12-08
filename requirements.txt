@@ -1,8 +1,8 @@
-import os
+# Зависимости проекта Chocolate Ratings
+# Установка: pip install -r requirements.txt
 
-# Записываем зависимости для первой и второй частей проекта
-requirements = """pandas
 numpy
+pandas
 matplotlib
 scikit-learn
-"""
+jupyter
